@@ -124,6 +124,48 @@ All the changes are updated to the database.
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/profileupdate.PNG)
 
+**Task 2: Snake Game in Angular**
+
+**Application Description:**
+Create a basic Snake game in Angular
+*The snake is made of a head and body, the player controls the head and the body follows
+*A piece of food randomly spawns on the board 
+*When the Snake head passes over the food, it “eats” it, growing one block longer
+*If the snake collides with the wall the game is over
+*If the snake collides with itself the game is over
+*The game continues until the snake collides with itself or the wall
+
+
+**Steps followed to achieve:**
+
+A HTML file to house the divs creating the grid and start button
+
+![](https://i.imgur.com/nRZ3o0b.png)
+
+Styling to render the game space
+
+![](https://i.imgur.com/zvmtuuY.png)
+
+Initial variable setups, laying out the controls to map keyCodes to WASD and colors to reflect game items
+
+![](https://i.imgur.com/tsSnMDU.png)
+
+Code to record keyboard input and move the snake head based on WASD
+
+![](https://i.imgur.com/d5NsdJj.png)
+
+Code to update colors on the game board to reflect the snake and the snake’s logical location
+
+![](https://i.imgur.com/UjPGwlq.png)
+
+Functions to handle food interaction and collision 
+
+![](https://i.imgur.com/vq16La1.png)
+
+Functions to handle game over and when the game is running
+
+![](https://i.imgur.com/Wjyv6rs.png)
+
 
 **Task 3: Develop a search engine related to Google Knowledge Graph Search API**
 
