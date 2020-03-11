@@ -49,12 +49,15 @@ _**Login Component:**_
 
 The login component is designed in such a way that it needs the username and password of the user. It validates if the username and password mismatch happens. The following code is responsible for the validation:
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/login_component.PNG)
 
 _**Output screen**_
 
-<image 1>
-<image 2>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/login.PNG)
+
+Validation:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/login_validation.PNG)
 
 _**Register Component:**_ 
 
@@ -62,16 +65,17 @@ The register component takes in the first name, last name, email, mobile number 
 
 The following code is responsible for the register validation:
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/register_component.PNG)
 
 _**Output screen**_
 
-<image 1>
-<image 2>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/register.PNG)
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/register_validation.PNG)
 
 All the details are stored in the database. Here is the screenshot of the mlab where the user details are stored.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/mlab.PNG)
 
 _**Dashboard:**_ 
 
@@ -79,46 +83,46 @@ The dashboard component is empty if the user is the first time user and all thei
 
 The code responsible for getting all the enrolled courses:
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/home_component.PNG)
 
 Output dashboard screen for the first time user: 
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/dashboard.PNG)
 
 Dashboard after at least one course got enrolled.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/dashboard_after.PNG)
 
 The mlab screenshot before the course is enrolled:
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/before_courses_mlab.PNG)
 
 The mlab screenshot after the course is enrolled:
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/after_courses_mlab.PNG)
 
 _**Explore courses:**_ 
 
 The explore courses component has all the different courses where the user can explore and enroll if any course he feels interested into. At present there are 6 courses we have added.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/Explore_courses.PNG)
 
 When the user clicks on the button explore, then they redirect to the info of the particular course. The individual screen is as follows.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/about_course.PNG)
 
 When the user clicks on enroll, then they are considered to be enrolled and then it appears on their dashboard.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/web_component.PNG)
 
 _**View/update profile:**_ The view/update component is used to update the profile of the user, on a constraint that they cannot change their email instead they can add additional email.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/profile_component.PNG)
 
 _**Output screen:**_
 All the changes are updated to the database.
 
-<image 1> 
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/MOOC/profileupdate.PNG)
 
 
 **Task 3: Develop a search engine related to Google Knowledge Graph Search API**
@@ -132,31 +136,31 @@ All the changes are updated to the database.
 
 A HTML file is written where it consists of the UI part.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/api_html.PNG)
 
 A javascript file where the validations are done. It also contains the API call and it returns a JSON response which is parsed back into the HTML to display.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/api_js.PNG)
 
 For this to happen we need to get the API keys where we need to create a google developers account and create a project.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/project_creation.PNG)
 
 Enable the Google Knowledge Search API credentials for the project created.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/project_credentials.PNG)
 
 The output for the application is as follows:
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/output_1.PNG)
 
 When a user types in the related search and hits enter the following result is displayed.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/output_2.PNG)
 
 It also has the more info button where it takes to the respective web page.
 
-<image 1>
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_Lab/blob/master/Documentation/Knowledge_search_api/output_3.PNG)
 
 
 
