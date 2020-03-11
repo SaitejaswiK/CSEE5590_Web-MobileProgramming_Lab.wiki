@@ -1,4 +1,4 @@
-**Student Name: Floyd Liam Conner**
+**Student Name: Liam Floyd**
 
 **Class Id: 8**
 
