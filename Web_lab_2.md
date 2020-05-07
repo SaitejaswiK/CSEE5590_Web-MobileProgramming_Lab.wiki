@@ -29,6 +29,20 @@ The main aim of the lab assignment is to focus on the technologies helpful for a
 * Firebase
 * SQLite
 
+**Task 1: Develop a Student Portal**
+
+**Application Description:**
+
+* The application begins on the login screen, where the user has the option to either input their username and password then follow the login button to login or to register if they don’t have an account.
+* On the register page the user will input their username, password, first name, last name, favorite movie, and favorite book (used as example user data to display back to the user)
+* All of the information is stored in a user database with SQLite. Each row represents a user and all of the above registration data corresponds to the columns of the database
+* Upon successful sign-in the user is redirected to a page that displays back their first name, last name, favorite movie, and favorite book.
+
+Output Screens:
+
+
+
+
 
 **Task 2: Develop a Chat Application**
 
