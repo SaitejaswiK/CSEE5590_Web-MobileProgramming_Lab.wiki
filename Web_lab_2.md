@@ -6,7 +6,7 @@
 
 **Class Id: 13**
 
-**Student Name: Saitejaswi Koppuravuri**
+**Student Name: Saitejaswi K**
 
 **Class Id: 15**
 ***
